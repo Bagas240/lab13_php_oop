@@ -13,7 +13,7 @@ try {
     $perPage = 10;
     $page = ($page && $page > 0) ? $page : 1;
     $offset = ($page - 1) * $perPage;
-    $like = '%' . $keyword . '%';
+    $like = '%' . addcslashes($keyword, '\\%_') . '%';
 
     // Hitung seluruh data yang cocok untuk menentukan jumlah halaman.
     $countSql = "SELECT COUNT(*) AS total

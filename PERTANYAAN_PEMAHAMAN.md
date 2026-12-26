@@ -1,12 +1,12 @@
 # Jawaban Pertanyaan Pemahaman (Bagian 13) & Latihan 3 No. 6
 
-## Latihan 3 — Nomor 6
+## Latihan 3 - Nomor 6
 **Mengapa input pengguna tidak boleh langsung digabungkan ke string SQL?**  
 Karena penggabungan string langsung membuka celah **SQL Injection**. Jika pengguna memasukkan karakter khusus seperti tanda kutip (`'`) atau ekspresi SQL (`' OR '1'='1`), struktur query bisa berubah dan mengeksekusi perintah yang tidak diinginkan (membaca, mengubah, atau menghapus data secara ilegal). Dengan *prepared statement*, perintah SQL dan nilai parameter dikirim terpisah sehingga input selalu diperlakukan sebagai data, bukan instruksi SQL.
 
 ---
 
-## Bagian 13 — Pertanyaan Pemahaman
+## Bagian 13 - Pertanyaan Pemahaman
 
 1. **Jelaskan perbedaan class dan object dengan contoh.**  
    `Class` adalah cetak biru (blueprint) yang mendefinisikan struktur data (*property*) dan perilaku (*method*), sedangkan `object` adalah wujud nyata (*instance*) yang dibuat dari class tersebut. Contoh: `class Mobil { ... }` adalah class, sedangkan `$mobilA = new Mobil();` adalah object-nya.
