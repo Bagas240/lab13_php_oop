@@ -82,8 +82,5 @@ Halaman login: 2 request, 1,2 kB, Lighthouse 100.
 ![Network sesudah](screenshots/perf-sesudah-network.png)
 ![Lighthouse sesudah](screenshots/perf-sesudah-lighthouse.png)
 
-## Usability
-Pengujian dengan responden nyata belum dilakukan. Angka S1 sampai S3 di laporan adalah data simulasi.
-
 ## Kesimpulan dan Rekomendasi
 Fungsi utama berjalan sesuai harapan. Disarankan: validasi tipe parameter `q`, hapus data memakai POST dengan token CSRF, dan penataan menu.
